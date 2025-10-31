@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About FEYOM</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    // Parallax + fade-in logic
+    window.addEventListener("scroll", function () {
+      document.querySelectorAll('.fade-in').forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) el.classList.add('show');
+      });
+      const scrolled = window.scrollY;
+      document.querySelectorAll(".hero, .page-banner").forEach(el => {
+        el.style.backgroundPositionY = -(scrolled * 0.25) + "px";
+      });
+    });
+  </script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <img src="images/logo.png" alt="FEYOM Logo" class="logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="donate.html" class="donate-btn">Donate</a>
+    </nav>
+  </header>
+
+  <!-- PAGE BANNER -->
+  <section class="page-banner" style="background-image:url('images/youth-worship.jpg');">
+    <h1>About FEYOM</h1>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="content fade-in">
+    <h2>Who We Are</h2>
+    <p>
+      The <strong>Free Evangelistic Youth Organization Movement (FEYOM)</strong> is a Christ-centered youth fellowship and empowerment movement headquartered in Nairobi, Kenya.  
+      Established to nurture the next generation of believers, FEYOM unites youth from churches, schools, and communities across the nation in worship, leadership training, and service.
+    </p>
+    <p>
+      FEYOM’s heartbeat is to create an environment where young people can worship God freely, develop their talents, gain mentorship, and make a positive social impact.  
+      We believe that every young person has a God-given purpose and deserves a chance to grow spiritually, intellectually, and socially.
+    </p>
+  </section>
+
+  <!-- MISSION AND VISION -->
+  <section class="content fade-in" style="background-color:#f9f9f9;">
+    <h2>Our Mission & Vision</h2>
+    <div style="max-width:900px;margin:auto;">
+      <h3>Mission</h3>
+      <p>
+        To empower young believers to grow in faith, leadership, and purpose through evangelism, mentorship, and community transformation.
+      </p>
+
+      <h3>Vision</h3>
+      <p>
+        To raise a united generation of Christian youth who influence their communities and the world for Christ through excellence, integrity, and service.
+      </p>
+    </div>
+  </section>
+
+  <!-- OUR ACTIVITIES -->
+  <section class="content fade-in">
+    <h2>What We Do</h2>
+    <div class="activities-grid">
+      <div class="activity">
+        <i class="fas fa-hands-praying"></i>
+        <h3>Worship & Evangelism</h3>
+        <p>FEYOM organizes open-air crusades, revivals, and worship events that bring youth together to glorify God and spread the gospel.</p>
+      </div>
+      <div class="activity">
+        <i class="fas fa-graduation-cap"></i>
+        <h3>Mentorship & Education</h3>
+        <p>Through mentorship and scholarship programs, we guide youth in academic growth, career planning, and moral development.</p>
+      </div>
+      <div class="activity">
+        <i class="fas fa-hand-holding-heart"></i>
+        <h3>Community Service</h3>
+        <p>We serve local communities through charity drives, school outreach, and social development projects that embody the love of Christ.</p>
+      </div>
+      <div class="activity">
+        <i class="fas fa-music"></i>
+        <h3>Music & Arts Ministry</h3>
+        <p>We inspire creativity through music, drama, and art that uplift and empower young believers to express their faith boldly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONY / QUOTE SECTION -->
+  <section class="content fade-in" style="background:#002855;color:white;padding:70px 20px;text-align:center;">
+    <blockquote style="max-width:700px;margin:auto;font-style:italic;">
+      “FEYOM is not just an organization — it’s a family of believers transforming lives, one youth at a time.”
+    </blockquote>
+    <p style="margin-top:15px;font-weight:500;">— FEYOM Leadership Team</p>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="content fade-in" style="text-align:center;padding:60px 20px;">
+    <h2>Join Our Movement</h2>
+    <p style="max-width:800px;margin:auto;">
+      Be part of something greater — join FEYOM today and make an eternal impact.  
+      Whether through worship, mentorship, volunteering, or support, your contribution helps shape a brighter future for young believers.
+    </p>
+    <a href="contact.html" class="cta" style="margin-top:25px;display:inline-block;">Join FEYOM Now</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 FEYOM | Nairobi, Kenya | Yours in Youth</p>
+  </footer>
+
+  <!-- FLOATING SOCIAL MEDIA BAR WITH TOOLTIP -->
+  <div class="social-float">
+    <a href="https://wa.me/254799382554" target="_blank" class="whatsapp" data-tooltip="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://facebook.com" target="_blank" class="facebook" data-tooltip="Visit Facebook Page"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://instagram.com" target="_blank" class="instagram" data-tooltip="Follow on Instagram"><i class="fab fa-instagram"></i></a>
+    <a href="https://youtube.com" target="_blank" class="youtube" data-tooltip="Watch on YouTube"><i class="fab fa-youtube"></i></a>
+  </div>
+
+  <!-- FLOATING WHATSAPP HELP BUTTON -->
+  <a href="https://wa.me/254799382554?text=Hello%20FEYOM%20Support%2C%20I%20need%20some%20help%20on%20the%20website."
+     class="whatsapp-help" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+    <span>Need help? Chat with FEYOM</span>
+  </a>
+
+  <!-- SCROLL TO TOP -->
+  <button id="scrollTopBtn" title="Go to top">↑</button>
+
+  <script>
+    // Scroll-to-top button
+    const scrollBtn = document.getElementById("scrollTopBtn");
+    window.addEventListener("scroll", () => {
+      scrollBtn.style.display = window.scrollY > 300 ? "block" : "none";
+    });
+    scrollBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+  </script>
+</body>
+</html>

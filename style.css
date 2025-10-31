@@ -1,0 +1,572 @@
+/* =======================================================
+   FEYOM WEBSITE — MASTER STYLE SHEET
+   Theme: Blue (#002855), White (#fff), Gold (#FFD700)
+   Author: Mac Morrison Kaburu
+========================================================= */
+
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* =======================================================
+   HEADER & NAVIGATION
+========================================================= */
+header {
+  background-color: #002855;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+  height: 55px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+  color: #FFD700;
+}
+
+.donate-btn {
+  background-color: #FFD700;
+  color: #002855 !important;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.donate-btn:hover {
+  background-color: #e0c000;
+}
+
+/* =======================================================
+   HERO & PAGE BANNERS
+========================================================= */
+.hero,
+.page-banner {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  color: white;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero {
+  background-image: url("images/hero-bg.jpg");
+}
+
+.page-banner {
+  background: #002855;
+  height: 60vh;
+}
+
+.page-banner h1,
+.hero h1 {
+  font-size: 2.8rem;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.hero .overlay {
+  background-color: rgba(0, 0, 0, 0.55);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.hero p {
+  max-width: 750px;
+  margin: 15px auto;
+  color: #f0f0f0;
+}
+
+.highlight {
+  color: #FFD700;
+  font-weight: 700;
+}
+
+/* =======================================================
+   CONTENT SECTIONS
+========================================================= */
+section.content,
+section.intro {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+section.content h2,
+section.intro h2 {
+  color: #002855;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+section.content p,
+section.intro p {
+  max-width: 850px;
+  margin: 0 auto 15px;
+  font-size: 1rem;
+  color: #333;
+}
+
+ul {
+  list-style: none;
+  max-width: 750px;
+  margin: 20px auto;
+  text-align: left;
+}
+
+ul li {
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.option {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.option:hover {
+  transform: translateY(-5px);
+}
+
+/* =======================================================
+   BUTTONS & CTAs
+========================================================= */
+.cta {
+  background-color: #002855;
+  color: #FFD700;
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.cta:hover {
+  background-color: #FFD700;
+  color: #002855;
+}
+
+/* =======================================================
+   FADE-IN ANIMATIONS
+========================================================= */
+.fade-in {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =======================================================
+   CONTACT PAGE FORMS
+========================================================= */
+.contact-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact-buttons {
+  margin-bottom: 20px;
+}
+
+.contact-buttons button {
+  background: #002855;
+  color: #FFD700;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.contact-buttons button:hover {
+  background: #FFD700;
+  color: #002855;
+}
+
+.form-box {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+  max-width: 650px;
+  margin: 0 auto 40px;
+  padding: 30px 25px;
+  text-align: left;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  background-color: #002855;
+  color: #FFD700;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+form button:hover {
+  background-color: #FFD700;
+  color: #002855;
+}
+
+/* =======================================================
+   GALLERY STYLES
+========================================================= */
+.gallery-section {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.gallery-section h2 {
+  color: #002855;
+  margin-bottom: 10px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 15px;
+  padding: 0 20px;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: scale(1.04);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.4s ease;
+}
+
+.gallery-item::after {
+  content: "View Photo";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 40, 85, 0.85);
+  color: #FFD700;
+  text-align: center;
+  padding: 8px 0;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.gallery-item:hover::after {
+  opacity: 1;
+}
+
+/* =======================================================
+   DONATION PAGE
+========================================================= */
+.donation-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+  padding: 0 20px;
+}
+
+.donation-card {
+  background: white;
+  border-radius: 12px;
+  padding: 30px 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.donation-card:hover {
+  transform: translateY(-5px);
+}
+
+.donation-card i {
+  font-size: 35px;
+  color: #002855;
+  margin-bottom: 10px;
+}
+
+.donation-card h3 {
+  color: #002855;
+  margin-bottom: 8px;
+}
+
+.mpesa-box {
+  border: 2px solid #FFD700;
+  border-radius: 10px;
+  padding: 25px;
+  display: inline-block;
+  text-align: left;
+  margin-top: 25px;
+}
+
+.highlight {
+  color: #FFD700;
+  font-weight: bold;
+}
+
+/* =======================================================
+   SOCIAL LINKS (in Contact page bottom)
+========================================================= */
+.social-links {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.social-links h3 {
+  color: #002855;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.social-links .icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.social-links .icons a {
+  color: #002855;
+  font-size: 24px;
+  background-color: #FFD700;
+  padding: 10px;
+  border-radius: 50%;
+  transition: 0.3s ease;
+}
+
+.social-links .icons a:hover {
+  background-color: #002855;
+  color: #FFD700;
+  transform: scale(1.1);
+}
+
+/* =======================================================
+   FLOATING SOCIAL BAR + TOOLTIP
+========================================================= */
+.social-float {
+  position: fixed;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 999;
+}
+
+.social-float a {
+  color: #fff;
+  font-size: 20px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Social Colors */
+.social-float .whatsapp { background-color: #25D366; }
+.social-float .facebook { background-color: #1877F2; }
+.social-float .instagram { background: linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); }
+.social-float .youtube { background-color: #FF0000; }
+
+.social-float a:hover {
+  transform: scale(1.15);
+  filter: brightness(1.1);
+}
+
+/* Tooltip */
+.social-float a::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  left: 50px;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #002855;
+  color: #FFD700;
+  padding: 6px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, left 0.3s ease;
+  font-size: 13px;
+  font-weight: 500;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.social-float a:hover::after {
+  opacity: 1;
+  left: 55px;
+}
+
+/* =======================================================
+   WHATSAPP HELP BUTTON
+========================================================= */
+.whatsapp-help {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background-color: #25D366;
+  color: white;
+  font-size: 18px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  text-decoration: none;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+  z-index: 999;
+}
+
+.whatsapp-help i {
+  font-size: 24px;
+}
+
+.whatsapp-help:hover {
+  background-color: #128C7E;
+  transform: scale(1.05);
+}
+
+.whatsapp-help span {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Small screens: icon only */
+@media (max-width: 600px) {
+  .whatsapp-help span {
+    display: none;
+  }
+  .whatsapp-help {
+    border-radius: 50%;
+    padding: 14px;
+  }
+}
+
+/* =======================================================
+   SCROLL TO TOP BUTTON
+========================================================= */
+#scrollTopBtn {
+  display: none;
+  position: fixed;
+  bottom: 25px;
+  left: 25px;
+  z-index: 99;
+  font-size: 20px;
+  border: none;
+  outline: none;
+  background-color: #002855;
+  color: #FFD700;
+  cursor: pointer;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+#scrollTopBtn:hover {
+  background-color: #FFD700;
+  color: #002855;
+}
+
+/* =======================================================
+   FOOTER
+========================================================= */
+footer {
+  background-color: #002855;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+/* =======================================================
+   RESPONSIVE ADJUSTMENTS
+========================================================= */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .content h2 {
+    font-size: 1.5rem;
+  }
+}

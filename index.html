@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FEYOM — Home</title>
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Shared stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Smooth scroll + fade-in + parallax init (works cross-page) -->
+  <script>
+    // Run when DOM loaded
+    document.addEventListener("DOMContentLoaded", function () {
+      // Smooth internal-anchor scrolling
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      });
+
+      // Fade-in trigger on load (in case some are already visible)
+      document.querySelectorAll('.fade-in').forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) el.classList.add('show');
+      });
+    });
+
+    // Fade-in on scroll and parallax background shift
+    window.addEventListener("scroll", function () {
+      // Fade-in sections
+      document.querySelectorAll('.fade-in').forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) el.classList.add('show');
+      });
+
+      // Parallax backgrounds (gentle)
+      const scrolled = window.scrollY;
+      document.querySelectorAll(".hero, .page-banner").forEach(el => {
+        // move background a little — adjust factor for speed
+        el.style.backgroundPositionY = -(scrolled * 0.25) + "px";
+      });
+    });
+  </script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <img src="images/logo.png" alt="FEYOM Logo" class="logo">
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="donate.html" class="donate-btn">Donate</a>
+    </nav>
+  </header>
+
+  <!-- HERO (parallax background image via CSS + JS) -->
+  <section class="hero">
+    <div class="overlay">
+      <h1>Welcome to <span class="highlight">FEYOM</span></h1>
+      <p>Yours in Youth — Building a generation that leads with faith, love, and service to God.</p>
+      <!-- No join CTA here — user reads first then invited later -->
+    </div>
+  </section>
+
+  <!-- MAIN INTRO: fade-in sections -->
+  <section class="intro fade-in">
+    <h2>Who We Are</h2>
+    <p>
+      <strong>Free Evangelistic Youth Organization Movement (FEYOM)</strong> is a Christian youth fellowship and empowerment platform based in Nairobi, Kenya.
+      We unite passionate young believers across the nation — students, professionals and volunteers — to grow spiritually, develop leadership skills, and impact communities through service.
+    </p>
+    <p>
+      FEYOM was founded to create a platform beyond church walls and regional barriers where youth worship freely, learn leadership, and serve society.
+    </p>
+  </section>
+
+  <!-- CORE VALUES -->
+  <section class="content fade-in">
+    <h2>Our Core Values</h2>
+    <ul>
+      <li><strong>Faith:</strong> God’s word is our foundation.</li>
+      <li><strong>Leadership:</strong> We nurture servant leaders.</li>
+      <li><strong>Service:</strong> We serve communities with love.</li>
+      <li><strong>Unity:</strong> We stand together beyond background.</li>
+      <li><strong>Excellence:</strong> We pursue excellence in worship and character.</li>
+    </ul>
+  </section>
+
+  <!-- ACTIVITIES SNAPSHOT -->
+  <section class="content fade-in">
+    <h2>What We Do</h2>
+    <p>We provide opportunities for growth through:</p>
+    <ul>
+      <li>Evangelism, revivals, and campus missions</li>
+      <li>Leadership and mentorship training programs</li>
+      <li>Music & arts ministries that inspire</li>
+      <li>Scholarships and student support for needy learners</li>
+      <li>Community development and volunteer projects</li>
+    </ul>
+  </section>
+
+  <!-- HIGHLIGHT / FEATURE BOXES (optional short cards) -->
+  <section class="content fade-in">
+    <div style="display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin-top:20px;">
+      <div class="option" style="width:260px;">
+        <h3>Youth Mentorship</h3>
+        <p>Regular mentorship groups to build faith, career and life skills.</p>
+      </div>
+      <div class="option" style="width:260px;">
+        <h3>Scholarships</h3>
+        <p>Support for needy students to continue their education.</p>
+      </div>
+      <div class="option" style="width:260px;">
+        <h3>Outreach</h3>
+        <p>Community projects and outreach missions—practical love in action.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GET INVOLVED SECTION: this is where the Join button scrolls to -->
+  <section id="join" class="content fade-in" style="background-color:#f9f9f9; padding: 70px 20px; border-top: 3px solid #FFD700;">
+    <h2>Get Involved with FEYOM</h2>
+    <p>
+      Every youth has a role to play in transforming the world through faith, unity and service.
+      Whether you volunteer, join our worship groups, sign up for leadership training, or support us financially—your involvement matters.
+    </p>
+    <p style="max-width:820px;margin:0 auto;">
+      To take the next step, click below to go to our registration & contact forms where you can apply for membership, student registration, or scholarships.
+    </p>
+    <a href="contact.html" class="cta" style="margin-top:22px;display:inline-block;">Proceed to Join Form</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 FEYOM | Nairobi, Kenya | Yours in Youth</p>
+  </footer>
+
+  <!-- SCROLL-TO-TOP BUTTON -->
+  <button id="scrollTopBtn" title="Go to top">↑</button>
+
+  <!-- FLOATING SOCIAL MEDIA BAR WITH TOOLTIP -->
+  <div class="social-float" aria-hidden="false">
+    <a href="https://wa.me/254799382554" target="_blank" class="whatsapp" data-tooltip="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://facebook.com" target="_blank" class="facebook" data-tooltip="Visit Facebook Page"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://instagram.com" target="_blank" class="instagram" data-tooltip="Follow on Instagram"><i class="fab fa-instagram"></i></a>
+    <a href="https://youtube.com" target="_blank" class="youtube" data-tooltip="Watch on YouTube"><i class="fab fa-youtube"></i></a>
+  </div>
+
+  <!-- FLOATING WHATSAPP HELP BUTTON -->
+  <a href="https://wa.me/254799382554?text=Hello%20FEYOM%20Support%2C%20I%20need%20some%20help%20on%20the%20website." 
+     class="whatsapp-help" target="_blank" aria-label="Chat with FEYOM support">
+    <i class="fab fa-whatsapp"></i>
+    <span>Need help? Chat with FEYOM</span>
+  </a>
+
+  <!-- SCRIPTS: scroll-to-top behavior and ensure button appears -->
+  <script>
+    // Scroll-to-top button logic
+    (function() {
+      const scrollBtn = document.getElementById("scrollTopBtn");
+      // show/hide
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 300) scrollBtn.style.display = "block";
+        else scrollBtn.style.display = "none";
+      });
+      // click -> smooth top
+      scrollBtn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    })();
+  </script>
+
+</body>
+</html>

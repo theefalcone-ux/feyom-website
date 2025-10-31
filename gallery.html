@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FEYOM — Gallery</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    // Fade-in and parallax
+    window.addEventListener("scroll", function () {
+      document.querySelectorAll('.fade-in').forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) el.classList.add('show');
+      });
+
+      const scrolled = window.scrollY;
+      document.querySelectorAll(".hero, .page-banner").forEach(el => {
+        el.style.backgroundPositionY = -(scrolled * 0.25) + "px";
+      });
+    });
+  </script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <img src="images/logo.png" alt="FEYOM Logo" class="logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="donate.html" class="donate-btn">Donate</a>
+    </nav>
+  </header>
+
+  <!-- PAGE BANNER -->
+  <section class="page-banner" style="background-image:url('images/gallery-banner.jpg');">
+    <h1>Gallery</h1>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section class="gallery-section fade-in">
+    <h2>Moments of Worship, Service & Fellowship</h2>
+    <p>Here’s a glimpse of how FEYOM youth glorify God through fellowship, music, outreach, and service to the community.</p>
+
+    <div class="gallery-grid">
+      <!-- 9 Image Slots (Add your actual image names) -->
+      <div class="gallery-item"><img src="images/IMG1.jpg" alt="Worship moment"></div>
+      <div class="gallery-item"><img src="images/IMG2.jpg" alt="Youth prayer"></div>
+      <div class="gallery-item"><img src="images/IMG3.jpg" alt="Group devotion"></div>
+      <div class="gallery-item"><img src="images/IMG4.jpg" alt="Sermon"></div>
+      <div class="gallery-item"><img src="images/IMG5.jpg" alt="Singing session"></div>
+      <div class="gallery-item"><img src="images/IMG6.jpg" alt="Dance worship"></div>
+      <div class="gallery-item"><img src="images/IMG7.jpg" alt="Community outreach"></div>
+      <div class="gallery-item"><img src="images/IMG8.jpg" alt="Youth discussion"></div>
+      <div class="gallery-item"><img src="images/IMG9.jpg" alt="Praise team"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 FEYOM | Nairobi, Kenya | Yours in Youth</p>
+  </footer>
+
+  <!-- FLOATING SOCIAL MEDIA BAR WITH TOOLTIP -->
+  <div class="social-float">
+    <a href="https://wa.me/254799382554" target="_blank" class="whatsapp" data-tooltip="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://facebook.com" target="_blank" class="facebook" data-tooltip="Visit Facebook Page"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://instagram.com" target="_blank" class="instagram" data-tooltip="Follow on Instagram"><i class="fab fa-instagram"></i></a>
+    <a href="https://youtube.com" target="_blank" class="youtube" data-tooltip="Watch on YouTube"><i class="fab fa-youtube"></i></a>
+  </div>
+
+  <!-- FLOATING WHATSAPP HELP BUTTON -->
+  <a href="https://wa.me/254799382554?text=Hello%20FEYOM%20Support%2C%20I%20need%20some%20help%20on%20the%20website."
+     class="whatsapp-help" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+    <span>Need help? Chat with FEYOM</span>
+  </a>
+
+  <!-- SCROLL TO TOP BUTTON -->
+  <button id="scrollTopBtn" title="Go to top">↑</button>
+
+  <script>
+    // Scroll-to-top button
+    const scrollBtn = document.getElementById("scrollTopBtn");
+    window.addEventListener("scroll", () => {
+      scrollBtn.style.display = window.scrollY > 300 ? "block" : "none";
+    });
+    scrollBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+  </script>
+</body>
+</html>

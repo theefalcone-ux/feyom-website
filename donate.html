@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FEYOM — Donate</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    // Parallax + fade-in
+    window.addEventListener("scroll", function () {
+      document.querySelectorAll('.fade-in').forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) el.classList.add('show');
+      });
+      const scrolled = window.scrollY;
+      document.querySelectorAll(".hero, .page-banner").forEach(el => {
+        el.style.backgroundPositionY = -(scrolled * 0.25) + "px";
+      });
+    });
+  </script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <img src="images/logo.png" alt="FEYOM Logo" class="logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="donate.html" class="active donate-btn">Donate</a>
+    </nav>
+  </header>
+
+  <!-- PAGE BANNER -->
+  <section class="page-banner" style="background-image:url('images/donate-banner.jpg');">
+    <h1>Support FEYOM</h1>
+  </section>
+
+  <!-- INTRO SECTION -->
+  <section class="content fade-in">
+    <h2>Why Your Support Matters</h2>
+    <p>
+      Every act of giving brings hope. Your donation enables <strong>FEYOM</strong> to continue empowering youth across Kenya — providing mentorship,
+      scholarships, and spiritual guidance to raise a generation that leads with purpose.
+    </p>
+    <p>
+      Together, we are changing lives through faith-based community service, outreach missions, and education support for underprivileged youth.
+    </p>
+  </section>
+
+  <!-- WHERE DONATIONS GO -->
+  <section class="content fade-in" style="background-color:#f9f9f9;">
+    <h2>Where Your Donation Goes</h2>
+    <div class="donation-grid">
+      <div class="donation-card">
+        <i class="fas fa-graduation-cap"></i>
+        <h3>Education & Scholarships</h3>
+        <p>Your contributions fund student tuition, materials, and mentorship programs for learners in need.</p>
+      </div>
+      <div class="donation-card">
+        <i class="fas fa-hands-helping"></i>
+        <h3>Community Outreach</h3>
+        <p>We support vulnerable communities through youth-led service projects and charity missions.</p>
+      </div>
+      <div class="donation-card">
+        <i class="fas fa-church"></i>
+        <h3>Evangelism & Ministry</h3>
+        <p>Your giving supports worship events, youth retreats, and evangelistic missions spreading God’s Word.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MPESA DONATION SECTION -->
+  <section class="content fade-in" style="text-align:center;">
+    <h2>Donate via M-PESA</h2>
+    <p>Use the following details to support our ministry through M-PESA PayBill:</p>
+    <div class="mpesa-box">
+      <p><strong>PAYBILL NUMBER:</strong> <span class="highlight">400200</span></p>
+      <p><strong>ACCOUNT NAME:</strong> <span class="highlight">FEYOM</span></p>
+      <p>After sending, kindly WhatsApp your confirmation to <strong>0799 382 554</strong> for records and a thank-you message.</p>
+    </div>
+    <p style="margin-top:25px;">
+      “Give, and it will be given to you. A good measure, pressed down, shaken together and running over.” — <em>Luke 6:38</em>
+    </p>
+    <a href="contact.html" class="cta" style="margin-top:30px;display:inline-block;">Contact Us for Other Options</a>
+  </section>
+
+  <!-- CLOSING THANK YOU -->
+  <section class="content fade-in" style="background:#002855;color:white;text-align:center;padding:60px 20px;">
+    <h2>Thank You for Your Support</h2>
+    <p style="max-width:750px;margin:auto;">
+      Every donation you make brings us closer to empowering the youth, spreading the Gospel, and making a lasting difference.
+      FEYOM appreciates your kindness, prayers, and generosity. Together we are stronger — together we shine His light.
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 FEYOM | Nairobi, Kenya | Yours in Youth</p>
+  </footer>
+
+  <!-- FLOATING SOCIAL MEDIA BAR -->
+  <div class="social-float">
+    <a href="https://wa.me/254799382554" target="_blank" class="whatsapp" data-tooltip="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://facebook.com" target="_blank" class="facebook" data-tooltip="Visit Facebook Page"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://instagram.com" target="_blank" class="instagram" data-tooltip="Follow on Instagram"><i class="fab fa-instagram"></i></a>
+    <a href="https://youtube.com" target="_blank" class="youtube" data-tooltip="Watch on YouTube"><i class="fab fa-youtube"></i></a>
+  </div>
+
+  <!-- FLOATING WHATSAPP HELP BUTTON -->
+  <a href="https://wa.me/254799382554?text=Hello%20FEYOM%20Support%2C%20I%20need%20some%20help%20on%20the%20website."
+     class="whatsapp-help" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+    <span>Need help? Chat with FEYOM</span>
+  </a>
+
+  <!-- SCROLL TO TOP BUTTON -->
+  <button id="scrollTopBtn" title="Go to top">↑</button>
+
+  <script>
+    const scrollBtn = document.getElementById("scrollTopBtn");
+    window.addEventListener("scroll", () => {
+      scrollBtn.style.display = window.scrollY > 300 ? "block" : "none";
+    });
+    scrollBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+  </script>
+
+</body>
+</html>
